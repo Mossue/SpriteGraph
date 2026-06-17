@@ -1,0 +1,13 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local indexes
+.spritegraph/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
